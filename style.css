@@ -1,0 +1,13 @@
+:root { color-scheme: light; background: #f8f2e6; color: #14241e; font: 1rem/1.65 -apple-system, BlinkMacSystemFont, sans-serif; }
+body { margin: 0; }
+header { background: #14241e; color: #f8f2e6; padding-block: 1rem; }
+nav, main, footer { width: min(44rem, calc(100% - 2.5rem)); margin-inline: auto; }
+nav { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; }
+nav strong { font: 1.65rem Georgia, serif; margin-inline-end: auto; }
+main { padding-block: 2.5rem; }
+h1, h2 { font-family: Georgia, serif; line-height: 1.15; }
+h1 { font-size: clamp(2.1rem, 6vw, 3.25rem); margin: 0 0 1rem; }
+h2 { font-size: 1.45rem; margin-top: 2rem; }
+a { color: inherit; text-underline-offset: .18em; }
+a:focus-visible { outline: 3px solid #b0873e; outline-offset: .25rem; }
+footer { border-top: 1px solid #cabc9f; padding-block: 1.25rem; }
